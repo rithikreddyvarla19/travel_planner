@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Importing fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap');
+
+@layer base {
+  :root {
+    --background: 0 0% 100%; /* Light background */
+    --foreground: 0 0% 10%; /* Dark text on light background */
+    --card: 0 0% 100%; /* White cards */
+    --card-foreground: 0 0% 15%; /* Slightly darker text for cards */
+    --popover: 0 0% 98%; /* Almost white */
+    --popover-foreground: 0 0% 15%; /* Dark text for popovers */
+    --primary: 203 89% 53%; /* Twitter blue for primary buttons */
+    --primary-foreground: 0 0% 100%; /* White text for primary buttons */
+    --secondary: 210 50% 96%; /* Very light blue */
+    --secondary-foreground: 203 89% 35%; /* Medium blue for secondary buttons */
+    --muted: 210 16% 95%; /* Subtle gray */
+    --muted-foreground: 0 0% 50%; /* Muted text */
+    --accent: 203 89% 53%; /* Accent same as primary */
+    --accent-foreground: 0 0% 100%; /* White text on accent */
+    --destructive: 0 84% 62%; /* Bright red for destructive actions */
+    --destructive-foreground: 0 0% 100%; /* White text for destructive actions */
+    --border: 210 16% 90%; /* Soft borders */
+    --input: 210 16% 90%; /* Input background */
+    --ring: 203 89% 70%; /* Focus ring with blue tint */
+    --radius: 0.5rem;
+    --chart-1: 203 89% 53%; /* Twitter blue for charts */
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+
+  .dark {
+    --background: 0 0% 8%; /* Dark mode background */
+    --foreground: 0 0% 98%; /* Light text on dark background */
+    --card: 0 0% 12%; /* Darker cards */
+    --card-foreground: 0 0% 85%; /* Light text for cards */
+    --popover: 0 0% 12%; /* Same as card */
+    --popover-foreground: 0 0% 85%; /* Light text for popovers */
+    --primary: 203 89% 53%; /* Twitter blue remains consistent */
+    --primary-foreground: 0 0% 100%; /* White text for primary buttons */
+    --secondary: 210 10% 20%; /* Dark blue-gray */
+    --secondary-foreground: 203 89% 70%; /* Bright blue for secondary buttons */
+    --muted: 210 10% 25%; /* Muted gray */
+    --muted-foreground: 0 0% 50%; /* Muted text */
+    --accent: 203 89% 53%; /* Same accent color */
+    --accent-foreground: 0 0% 100%; /* White text on accent */
+    --destructive: 0 84% 47%; /* Slightly darker red */
+    --destructive-foreground: 0 0% 100%; /* White text for destructive actions */
+    --border: 0 0% 20%; /* Dark borders */
+    --input: 0 0% 20%; /* Input background */
+    --ring: 203 89% 70%; /* Focus ring remains consistent */
+    --chart-1: 203 89% 53%; /* Twitter blue for charts */
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Poppins', sans-serif;
+  }
+}
